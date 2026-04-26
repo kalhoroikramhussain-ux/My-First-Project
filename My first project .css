@@ -1,0 +1,50 @@
+ body{
+            background-color: black;
+        }
+        .Grid-container{
+         display: grid;
+        gap: 10px;
+        padding: 20px;
+         grid-template-columns: 1fr 2fr 2fr;
+         grid-template-rows: 300px 200px 150px 300px;
+         grid-template-areas: 
+         "header header header "
+         "sidebar content1 content1 "
+         "sidebar content2 content3 "
+         "footer footer footer "
+         ;
+        }
+        .header{
+            grid-area: header;
+            background: linear-gradient(0deg , rgb(168, 61, 12) , rgb(167, 167, 18));
+        }
+         .sidebar{
+            grid-area: sidebar;
+            background: linear-gradient(135deg , rgb(15, 221, 15) , rgb(167, 18, 68));
+           
+        } 
+        .content1{
+            grid-area: content1;
+            background: linear-gradient(45deg , rgb(4, 141, 4) , rgb(88, 88, 12));
+            }
+         .content2{
+            grid-area: content2;
+            background: linear-gradient(180deg , rgb(13, 158, 202) , rgb(54, 54, 10));
+        } 
+        .content3{
+            grid-area: content3;
+            background: linear-gradient(145deg , rgb(202, 13, 129) , rgb(133, 126, 27));
+        }
+        .footer{
+            grid-area: footer;
+            background: linear-gradient(90deg , rgb(92, 155, 214) , rgb(202, 57, 202));
+        }
+        .Grid-container > div {
+            display: flex;
+            font-size: 40px;
+            font-weight: bold;
+            justify-content: center;
+            align-items: center;
+            border-radius: 15px;
+
+        }
